@@ -1,4 +1,7 @@
 Project Explanation
+
+
+
 This ISE291 project predicts hourly building electricity consumption using OLS, Ridge, and LASSO regression. The goal is to understand electricity usage patterns and compare the forecasting performance of these models.
 
 The dataset contains 43,680 hourly observations from 20 buildings across five sites, based on the Building Data Genome Project 2.
